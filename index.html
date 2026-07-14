@@ -3,12 +3,77 @@
 
 <head>
     <meta charset="utf-8">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Copse&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title id="title">San Diego Top Spots</title>
+    
 </head>
 
 <body>
-    <!-- Write your markup here -->
+    <div id="page-grid">
 
-    <!-- Don't forget to add your <script> tag here -->
+        <div id="container-text">
+            <h1>San Diego Top Spots</h1>
+            <h3>Plan your next trip!</h3>
+
+        <div id="image-controls">
+            <button id="prev"></button> 
+             <button id="next"></button>
+        </div> 
+        </div>
+
+        <div id="box">
+            <div id="sea-container">
+                <div id="boat">=
+                    <div id="sail"></div>
+                    <div id="mast"></div>
+                    <div id="hull"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="filters-box">
+            <h3 id="filters">Filters!</h3>
+            <button id="outdoors" class="btn">Outdoors</button>
+            <button id="food" class="btn">Food & Drink</button>
+            <button id="events" class="btn">Events</button>
+            <button id="beaches" class="btn">Beaches</button>
+            <button id="family" class="btn">Family Friendly</button>
+        </div>
+
+        <div id="sidebar">
+            <h3 id="Top-five">Top Five Must See Spots!</h3>
+            <li>Balboa Park</li>
+            <li>La Jolla Cove</li>
+            <li>USS Midway Mueseum</li>
+            <li>Torrey Pines State Natural Reserve</li>
+            <li>Cabrillo National Monument</li>
+            <div id="sidebar-photos">
+                <img src="assets/img/img2/img2-001.jpg" id="photo">
+                <img src="assets/img/img2/img2-002.jpg" id="photo">
+                <img src="assets/img/img2/img2-003.jpg" id="photo">
+                <img src="assets/img/img2/img2-004.jpg" id="photo">
+                <img src="assets/img/img2/img2-005.jpg" id="photo">
+            </div>
+        </div>
+    
+        <table id="table-spots">
+            <thead>
+                <tr>
+                    <th id="name">Name</th>
+                    <th id="description">Description</th>
+                    <th id="link">Link</th>
+                </tr>
+            </thead>
+            <tbody id="table">
+            </tbody>
+        </table>
+
+    </div>
+    <script src="main.js"></script>
 </body>
 
 </html>
